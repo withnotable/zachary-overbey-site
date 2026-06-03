@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>French Quarter Neighborhood Guide | Zachary Overbey</title>
+    <meta name="description" content="Historic cobblestone streets and elegant 18th-century architecture define this charming district along the Savannah River waterfront.">
+    <meta property="og:title" content="French Quarter Neighborhood Guide | Zachary Overbey">
+    <meta property="og:description" content="Historic cobblestone streets and elegant 18th-century architecture define this charming district along the Savannah River waterfront.">
+    <meta property="og:type" content="website">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Source+Sans+3:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../css/styles.css">
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Place",
+  "name": "French Quarter",
+  "url": "https://withnotable.github.io/zachary-overbey-site/neighborhoods/french-quarter.html",
+  "description": "Historic cobblestone streets and elegant 18th-century architecture define this charming district along the Savannah River waterfront.",
+  "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Savannah",
+    "addressRegion": "GA"
+  },
+  "containedInPlace": {
+    "@type": "Place",
+    "name": "Savannah, GA"
+  }
+}
+    </script>
+</head>
+<body>
+    <nav id="navbar">
+        <div class="nav-inner">
+            <a href="../index.html" class="nav-brand">Zachary Overbey <span>·</span> Realtor</a>
+            <ul class="nav-links">
+                <li><a href="../index.html">Home</a></li>
+                <li><a href="../about.html">About</a></li>
+                <li><a href="../index.html#neighborhoods">Neighborhoods</a></li>
+                <li><a href="../blog/index.html">Blog</a></li>
+                
+                <li><a href="../contact.html" class="nav-cta">Contact</a></li>
+            </ul>
+            <button class="nav-toggle" aria-label="Menu"><span></span><span></span><span></span></button>
+        </div>
+    </nav>
+
+    <div class="article-header">
+        <div class="article-header-inner">
+            <div class="meta-line"><span class="blog-card-category">Neighborhood Guide</span><span>Savannah, GA</span></div>
+            <h1>French Quarter</h1>
+            <p class="article-lede">Historic cobblestone streets and elegant 18th-century architecture define this charming district along the Savannah River waterfront.</p>
+        </div>
+    </div>
+
+    <div class="article-body">
+        <h2>Historic Character and Architecture</h2><p>The French Quarter showcases some of Savannah's most pristine examples of 18th and 19th-century architecture, with elegant townhouses, historic inns, and converted warehouses lining cobblestone streets. This compact district features distinctive Georgian and Federal-style buildings, many with characteristic Savannah details like ornate ironwork, shuttered windows, and brick facades that have been carefully preserved over centuries.</p><h2>Riverfront Location</h2><p>Positioned along the Savannah River, this neighborhood offers direct access to the historic waterfront with its scenic views and river breeze. The elevated bluffs provide natural vantage points, while the lower river level connects to maritime activities and river commerce that have shaped the area since colonial times.</p><h2>Dining and Local Culture</h2><p>The quarter's narrow streets house an eclectic mix of restaurants, cafes, and taverns, many occupying buildings with rich historical significance. Local establishments range from casual river-view spots to intimate dining rooms tucked into converted historic spaces, reflecting the area's blend of maritime heritage and Southern culinary traditions.</p><h2>Walkable Historic District</h2><p>Compact and pedestrian-friendly, the French Quarter connects easily to Savannah's broader historic district via tree-lined streets and walkways. The neighborhood's scale encourages exploration on foot, with historic markers, architectural details, and river access points creating natural destinations within a few blocks' walk.</p>
+        <div class="neighborhood-cta">
+            <h3>Considering French Quarter?</h3>
+            <p>Zachary Overbey knows this area firsthand. Reach out for local guidance.</p>
+            <a href="../contact.html" class="btn-primary">Ask Zachary About French Quarter</a>
+        </div>
+    </div>
+
+    <footer>
+        <div class="footer-brand">Zachary Overbey · Notable Internal Test</div>
+        <p>Equal Housing Opportunity</p>
+        <p class="footer-disclaimer">Content on this site is created with AI assistance and reviewed by Zachary Overbey.</p>
+        <div class="footer-links">
+            <a href="../index.html">Home</a>
+            <a href="../about.html">About</a>
+            <a href="../blog/index.html">Blog</a>
+            <a href="../contact.html">Contact</a>
+            <a href="https://withnotable.ai" target="_blank" rel="noopener noreferrer">Powered by withNotable</a>
+        </div>
+    </footer>
+    <script>
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(e => { if (e.isIntersecting) e.target.classList.add('visible'); });
+        }, { threshold: 0.1, rootMargin: '0px 0px -50px 0px' });
+        document.querySelectorAll('.fade-in').forEach(el => observer.observe(el));
+        window.addEventListener('scroll', () => {
+            const nav = document.getElementById('navbar');
+            if (nav) nav.classList.toggle('scrolled', window.scrollY > 50);
+        });
+        const navToggle = document.querySelector('.nav-toggle');
+        const navLinks = document.querySelector('.nav-links');
+        if (navToggle && navLinks) {
+            navToggle.addEventListener('click', () => { navLinks.classList.toggle('mobile-open'); navToggle.classList.toggle('active'); });
+        }
+        document.querySelectorAll('.faq-question').forEach(q => {
+            q.addEventListener('click', () => {
+                const item = q.parentElement;
+                const wasOpen = item.classList.contains('open');
+                document.querySelectorAll('.faq-item').forEach(i => i.classList.remove('open'));
+                if (!wasOpen) item.classList.add('open');
+            });
+        });
+    </script>
+</body>
+</html>

@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://withnotable.github.io/zachary-overbey-site/sitemap.xml

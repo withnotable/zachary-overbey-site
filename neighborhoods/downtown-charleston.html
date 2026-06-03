@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Downtown Charleston Neighborhood Guide | Zachary Overbey</title>
+    <meta name="description" content="Historic downtown district featuring antebellum architecture, cobblestone streets, and Spanish moss-draped squares along the Savannah River.">
+    <meta property="og:title" content="Downtown Charleston Neighborhood Guide | Zachary Overbey">
+    <meta property="og:description" content="Historic downtown district featuring antebellum architecture, cobblestone streets, and Spanish moss-draped squares along the Savannah River.">
+    <meta property="og:type" content="website">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Source+Sans+3:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../css/styles.css">
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Place",
+  "name": "Downtown Charleston",
+  "url": "https://withnotable.github.io/zachary-overbey-site/neighborhoods/downtown-charleston.html",
+  "description": "Historic downtown district featuring antebellum architecture, cobblestone streets, and Spanish moss-draped squares along the Savannah River.",
+  "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Savannah",
+    "addressRegion": "GA"
+  },
+  "containedInPlace": {
+    "@type": "Place",
+    "name": "Savannah, GA"
+  }
+}
+    </script>
+</head>
+<body>
+    <nav id="navbar">
+        <div class="nav-inner">
+            <a href="../index.html" class="nav-brand">Zachary Overbey <span>·</span> Realtor</a>
+            <ul class="nav-links">
+                <li><a href="../index.html">Home</a></li>
+                <li><a href="../about.html">About</a></li>
+                <li><a href="../index.html#neighborhoods">Neighborhoods</a></li>
+                <li><a href="../blog/index.html">Blog</a></li>
+                
+                <li><a href="../contact.html" class="nav-cta">Contact</a></li>
+            </ul>
+            <button class="nav-toggle" aria-label="Menu"><span></span><span></span><span></span></button>
+        </div>
+    </nav>
+
+    <div class="article-header">
+        <div class="article-header-inner">
+            <div class="meta-line"><span class="blog-card-category">Neighborhood Guide</span><span>Savannah, GA</span></div>
+            <h1>Downtown Charleston</h1>
+            <p class="article-lede">Historic downtown district featuring antebellum architecture, cobblestone streets, and Spanish moss-draped squares along the Savannah River.</p>
+        </div>
+    </div>
+
+    <div class="article-body">
+        <h2>Historic Architecture and Layout</h2><p>Downtown Charleston in Savannah showcases the city's colonial and antebellum heritage through its distinctive grid pattern of tree-lined streets and public squares. The district features a collection of historic homes, commercial buildings, and churches that reflect various architectural periods, from Georgian and Federal styles to Greek Revival and Victorian influences. Cobblestone streets and Spanish moss-draped oak trees create the neighborhood's signature atmospheric character.</p><h2>River District and Waterfront</h2><p>The neighborhood extends to the Savannah River, where the historic River Street runs along the waterfront. This area features converted cotton warehouses that now house shops, galleries, and restaurants. The elevated bluffs and riverside walkways provide views of river traffic and connect to the broader historic district through steep stone staircases and ramps.</p><h2>Squares and Green Spaces</h2><p>Multiple public squares punctuate the neighborhood's grid system, each featuring mature trees, benches, and historic monuments. These green spaces serve as focal points for surrounding blocks and provide outdoor gathering areas within the urban environment. The squares vary in size and character, with some featuring fountains or statuary that reflects different periods of the city's history.</p><h2>Local Culture and Pace</h2><p>The district maintains an unhurried Southern pace with a blend of tourism and local commerce. Horse-drawn carriages share streets with pedestrians, while local artisans, street performers, and outdoor vendors contribute to the area's cultural atmosphere. The neighborhood's walkable scale encourages exploration of its historic sites, local establishments, and architectural details.</p>
+        <div class="neighborhood-cta">
+            <h3>Considering Downtown Charleston?</h3>
+            <p>Zachary Overbey knows this area firsthand. Reach out for local guidance.</p>
+            <a href="../contact.html" class="btn-primary">Ask Zachary About Downtown Charleston</a>
+        </div>
+    </div>
+
+    <footer>
+        <div class="footer-brand">Zachary Overbey · Notable Internal Test</div>
+        <p>Equal Housing Opportunity</p>
+        <p class="footer-disclaimer">Content on this site is created with AI assistance and reviewed by Zachary Overbey.</p>
+        <div class="footer-links">
+            <a href="../index.html">Home</a>
+            <a href="../about.html">About</a>
+            <a href="../blog/index.html">Blog</a>
+            <a href="../contact.html">Contact</a>
+            <a href="https://withnotable.ai" target="_blank" rel="noopener noreferrer">Powered by withNotable</a>
+        </div>
+    </footer>
+    <script>
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(e => { if (e.isIntersecting) e.target.classList.add('visible'); });
+        }, { threshold: 0.1, rootMargin: '0px 0px -50px 0px' });
+        document.querySelectorAll('.fade-in').forEach(el => observer.observe(el));
+        window.addEventListener('scroll', () => {
+            const nav = document.getElementById('navbar');
+            if (nav) nav.classList.toggle('scrolled', window.scrollY > 50);
+        });
+        const navToggle = document.querySelector('.nav-toggle');
+        const navLinks = document.querySelector('.nav-links');
+        if (navToggle && navLinks) {
+            navToggle.addEventListener('click', () => { navLinks.classList.toggle('mobile-open'); navToggle.classList.toggle('active'); });
+        }
+        document.querySelectorAll('.faq-question').forEach(q => {
+            q.addEventListener('click', () => {
+                const item = q.parentElement;
+                const wasOpen = item.classList.contains('open');
+                document.querySelectorAll('.faq-item').forEach(i => i.classList.remove('open'));
+                if (!wasOpen) item.classList.add('open');
+            });
+        });
+    </script>
+</body>
+</html>

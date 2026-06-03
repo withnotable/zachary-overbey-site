@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Harleston Village Neighborhood Guide | Zachary Overbey</title>
+    <meta name="description" content="Harleston Village offers tree-lined streets, historic architecture, and walkable access to Savannah's downtown squares and waterfront.">
+    <meta property="og:title" content="Harleston Village Neighborhood Guide | Zachary Overbey">
+    <meta property="og:description" content="Harleston Village offers tree-lined streets, historic architecture, and walkable access to Savannah's downtown squares and waterfront.">
+    <meta property="og:type" content="website">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Source+Sans+3:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../css/styles.css">
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Place",
+  "name": "Harleston Village",
+  "url": "https://withnotable.github.io/zachary-overbey-site/neighborhoods/harleston-village.html",
+  "description": "Harleston Village offers tree-lined streets, historic architecture, and walkable access to Savannah's downtown squares and waterfront.",
+  "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Savannah",
+    "addressRegion": "GA"
+  },
+  "containedInPlace": {
+    "@type": "Place",
+    "name": "Savannah, GA"
+  }
+}
+    </script>
+</head>
+<body>
+    <nav id="navbar">
+        <div class="nav-inner">
+            <a href="../index.html" class="nav-brand">Zachary Overbey <span>·</span> Realtor</a>
+            <ul class="nav-links">
+                <li><a href="../index.html">Home</a></li>
+                <li><a href="../about.html">About</a></li>
+                <li><a href="../index.html#neighborhoods">Neighborhoods</a></li>
+                <li><a href="../blog/index.html">Blog</a></li>
+                
+                <li><a href="../contact.html" class="nav-cta">Contact</a></li>
+            </ul>
+            <button class="nav-toggle" aria-label="Menu"><span></span><span></span><span></span></button>
+        </div>
+    </nav>
+
+    <div class="article-header">
+        <div class="article-header-inner">
+            <div class="meta-line"><span class="blog-card-category">Neighborhood Guide</span><span>Savannah, GA</span></div>
+            <h1>Harleston Village</h1>
+            <p class="article-lede">Harleston Village offers tree-lined streets, historic architecture, and walkable access to Savannah's downtown squares and waterfront.</p>
+        </div>
+    </div>
+
+    <div class="article-body">
+        <h2>Historic Character and Architecture</h2><p>Harleston Village showcases Savannah's architectural heritage with antebellum mansions, Victorian townhouses, and classic Southern homes set among moss-draped live oaks. The neighborhood's tree-canopied streets feature a mix of restored historic residences and thoughtfully designed newer construction that complements the area's traditional aesthetic.</p><h2>Geography and Walkability</h2><p>Located south of downtown Savannah, Harleston Village enjoys proximity to the Historic District's famous squares while maintaining its own distinct residential character. The neighborhood's grid of walkable streets connects residents to nearby parks, the Savannah River waterfront, and downtown's collection of shops and restaurants.</p><h2>Local Culture and Lifestyle</h2><p>The area reflects Savannah's leisurely Southern pace, with wide porches, garden courtyards, and tree-shaded sidewalks that encourage strolling. Historic preservation is woven into the neighborhood's identity, creating an atmosphere where architectural heritage and modern living coexist naturally.</p><h2>Green Spaces and Recreation</h2><p>Forsyth Park's 30-acre expanse borders the neighborhood, featuring walking paths, open lawns, and the iconic Forsyth Park Fountain. The park serves as a central gathering place with space for outdoor activities and community events throughout the year.</p>
+        <div class="neighborhood-cta">
+            <h3>Considering Harleston Village?</h3>
+            <p>Zachary Overbey knows this area firsthand. Reach out for local guidance.</p>
+            <a href="../contact.html" class="btn-primary">Ask Zachary About Harleston Village</a>
+        </div>
+    </div>
+
+    <footer>
+        <div class="footer-brand">Zachary Overbey · Notable Internal Test</div>
+        <p>Equal Housing Opportunity</p>
+        <p class="footer-disclaimer">Content on this site is created with AI assistance and reviewed by Zachary Overbey.</p>
+        <div class="footer-links">
+            <a href="../index.html">Home</a>
+            <a href="../about.html">About</a>
+            <a href="../blog/index.html">Blog</a>
+            <a href="../contact.html">Contact</a>
+            <a href="https://withnotable.ai" target="_blank" rel="noopener noreferrer">Powered by withNotable</a>
+        </div>
+    </footer>
+    <script>
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(e => { if (e.isIntersecting) e.target.classList.add('visible'); });
+        }, { threshold: 0.1, rootMargin: '0px 0px -50px 0px' });
+        document.querySelectorAll('.fade-in').forEach(el => observer.observe(el));
+        window.addEventListener('scroll', () => {
+            const nav = document.getElementById('navbar');
+            if (nav) nav.classList.toggle('scrolled', window.scrollY > 50);
+        });
+        const navToggle = document.querySelector('.nav-toggle');
+        const navLinks = document.querySelector('.nav-links');
+        if (navToggle && navLinks) {
+            navToggle.addEventListener('click', () => { navLinks.classList.toggle('mobile-open'); navToggle.classList.toggle('active'); });
+        }
+        document.querySelectorAll('.faq-question').forEach(q => {
+            q.addEventListener('click', () => {
+                const item = q.parentElement;
+                const wasOpen = item.classList.contains('open');
+                document.querySelectorAll('.faq-item').forEach(i => i.classList.remove('open'));
+                if (!wasOpen) item.classList.add('open');
+            });
+        });
+    </script>
+</body>
+</html>
